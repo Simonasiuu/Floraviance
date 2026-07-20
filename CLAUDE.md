@@ -29,4 +29,8 @@
 5. SEO audit + implementation
 
 ## Memory Notes (store-specific learnings)
-- (populated as we learn things about this store's schema/catalog/theme)
+- Store is a real jewelry brand (pearls/florals/butterflies motifs — earrings, rings, bracelets), ~20+ products, mostly single-variant ("Default Title"), a few with Size/Color-style options (e.g. Pink/Blue, Silver/Gold, White/Grey).
+- Lifetime order history (as of 2026-07-20): only 6 orders total, all placed Dec 22 2025 – Jan 5 2026, $1,302 AUD gross. No orders since — store appears to have gone quiet after a brief initial sales burst. ShopifyQL analytics need a wide SINCE window (e.g. -300d) to capture this store's order history; the default -30d/-90d windows return empty.
+- Top lifetime seller (Rosabella Butterfly Bangle, $354) is currently **ARCHIVED with 0 inventory** — was selling well but got pulled/sold out and never relisted or restocked.
+- Data-quality issue found: at least two pairs of apparent duplicate product listings — "The Azure Blossom Ring" (two separate product IDs, handles `ring-2` and `the-azure-blossom-ring`) and "Majesty Flora Studs" (handles `majesty-flora-studs` and `majesty-flora-studs-1`). Worth flagging in SEO audit (duplicate content / customer confusion) and resolving before choosing bundle products.
+- Most products have empty `productType` and no `tags` set — collections/smart-collection rules by type or tag won't work well until this is cleaned up.
