@@ -10,3 +10,4 @@ Every API call that mutates the store and every file change in this repo is logg
   - Lifetime revenue: AUD $1,302 gross across 6 orders (1 refunded).
   - Top sellers by gross sales: Rosabella Butterfly Bangle $354 (**ARCHIVED, 0 stock**), Aurora Pearl Studs $176, Azure Blossom Ring $136 gross/$68 net (refunded), Sovereign Clover Bracelet $118, Celeste Pearl Cluster $108, Manifested Muse Butterfly Studs $98, Moonlit Pearl Crescent Earrings $98, Majesty Flora Studs $78, Pearl Reverie Ring $68, Lune de Perles Ring $68.
   - No mutations made.
+- **Relisted The Rosabella Butterfly Bangle** (gid://shopify/Product/8019724566667), merchant-approved: `update-product` status ARCHIVED → ACTIVE, then `set-inventory` at Floraviance Warehouse (gid://shopify/Location/78814216331) 0 → 20 units, reason `restock`. Price unchanged at $118.00 AUD.
