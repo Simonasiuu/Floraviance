@@ -21,6 +21,9 @@
 5. **Log everything.** Every Shopify API mutation and every file change made in this repo is recorded in `PROGRESS.md` as it happens.
 6. **Ask when data is missing.** Don't invent product details, prices, images, or copy — confirm with the merchant first.
 
+## SEO Governance Rule
+Every new product must ship with, before going Active: a descriptive handle, `seo.title` + `seo.description`, `productType`, 2-3 relevant `tags`, and non-empty image alt text. See `SEO_FRAMEWORK.md` for the full audit framework and prioritized backlog.
+
 ## Session Objectives (2026-07-20)
 1. Launch a new product (draft first)
 2. Product bundle with 20% discount offer
